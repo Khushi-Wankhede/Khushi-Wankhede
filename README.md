@@ -1,5 +1,14 @@
+
 # 💫 About Me:
-Data tells a story—and I love finding it. I am Khushi Wankhede, a Data Analytics enthusiast with a strong interest in Business Intelligence, Data Visualization, and SQL-based analytics. Passionate about transforming complex datasets into clear, actionable insights, I aim to help organizations make smarter, faster, and more informed decisions through the power of data. I am continuously learning and exploring advanced analytics tools, techniques, and industry best practices to deepen my expertise and stay at the forefront of the ever-evolving data landscape.<br>Programming Languages: Python<br>Data & Analytics: Power BI<br>Databases: MySQL<br>Tools: Power BI, VS Code, Jupyter notebook<br>
+
+Hi! I'm Khushi Wankhede, a Computer Science graduate specializing in Internet of Things (IoT), with an interest in web development and technology.
+
+I enjoy exploring new technologies, working on practical projects, and turning ideas into functional and user-friendly web experiences.
+
+I'm familiar with HTML, CSS, Bootstrap, JavaScript, jQuery, React.js, Firebase, and WordPress. I'm continuously learning, improving my skills, and exploring new ways to grow as a developer.
+
+I believe in learning by doing and making progress with every project I build.
+
 
 
 ## 🌐 Socials:
